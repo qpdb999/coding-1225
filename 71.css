@@ -1,0 +1,163 @@
+/*
+CSS Transform과 Transition
+
+오늘 배운 내용
+
+이번에는 CSS에서 요소의 모양과 위치를 변경하는 Transform과 변화 과정을 부드럽게 만드는 Transition에 대해 배웠다.
+
+Transform은 요소를 이동하거나 회전시키고 크기와 기울기를 변경하는 기능이다.
+
+Transition은 CSS 속성의 값이 변경될 때 일정한 시간 동안 부드럽게 변화하도록 만드는 기능이다.
+
+Transform의 대표적인 기능으로 translate, rotate, scale, skew가 있다.
+
+Transition은 transition-property, transition-duration, transition-timing-function, transition-delay를 사용하여 변화 효과를 설정할 수 있다.
+
+
+정의
+
+Transform
+요소의 위치와 크기, 회전, 기울기 등을 변경하는 속성이다.
+
+translate
+요소를 가로 또는 세로 방향으로 이동시킨다.
+
+rotate
+요소를 회전시킨다.
+
+scale
+요소의 크기를 확대하거나 축소한다.
+
+skew
+요소를 기울인다.
+
+Transition
+CSS 속성이 변경될 때 일정한 시간 동안 부드럽게 변화하도록 만드는 속성이다.
+
+transition-property
+변화 효과를 적용할 CSS 속성을 지정한다.
+
+transition-duration
+변화가 진행되는 시간을 지정한다.
+
+transition-timing-function
+변화가 진행되는 속도와 방식을 지정한다.
+
+transition-delay
+변화가 시작되기 전 대기 시간을 지정한다.
+
+
+사용 방법
+
+1. 요소 이동하기
+
+.box {
+    transform: translate(50px, 20px);
+}
+
+2. 요소 회전하기
+
+.box {
+    transform: rotate(45deg);
+}
+
+3. 요소 크기 변경하기
+
+.box {
+    transform: scale(1.2);
+}
+
+4. 요소 기울이기
+
+.box {
+    transform: skew(10deg);
+}
+
+5. Transition 기본 설정
+
+.box {
+    transition: background-color 0.5s;
+}
+
+.box:hover {
+    background-color: skyblue;
+}
+
+6. 여러 속성에 Transition 적용하기
+
+.box {
+    transition: all 0.3s ease;
+}
+
+.box:hover {
+    transform: scale(1.1);
+    background-color: lightblue;
+}
+
+
+코드 분석
+
+transform: translate(50px, 20px)는 요소를 오른쪽으로 50px, 아래쪽으로 20px 이동시킨다.
+
+transform: rotate(45deg)는 요소를 45도 회전시킨다.
+
+transform: scale(1.2)는 요소의 크기를 원래 크기의 1.2배로 확대한다.
+
+transform: skew(10deg)는 요소를 기울인다.
+
+transition: background-color 0.5s는 배경색이 변경될 때 0.5초 동안 부드럽게 변화하도록 한다.
+
+transition: all 0.3s ease는 변경되는 여러 CSS 속성에 0.3초 동안 부드러운 변화 효과를 적용한다.
+
+ease는 처음과 끝이 부드럽게 변화하는 속도 방식이다.
+
+hover와 함께 사용하면 마우스를 올렸을 때 자연스러운 움직임을 만들 수 있다.
+
+
+내가 한 것
+
+Transform을 사용하여 요소의 위치와 크기를 변경하고 회전시키는 방법을 연습했다.
+
+Transition을 사용하여 배경색과 크기가 부드럽게 변하도록 설정했다.
+
+hover와 함께 사용하면 마우스를 올렸을 때 자연스러운 애니메이션 효과를 만들 수 있다는 것을 확인했다.
+
+
+복습하면서 알게 된 점
+
+Transform은 요소의 위치나 모양을 변경하는 기능이다.
+
+Transition은 CSS 속성이 변경되는 과정을 부드럽게 만들어 준다.
+
+translate는 이동, rotate는 회전, scale은 크기 변경, skew는 기울이기에 사용한다.
+
+transition-duration으로 변화에 걸리는 시간을 설정할 수 있다.
+
+Transform만 사용하면 변화가 즉시 적용되지만 Transition을 함께 사용하면 부드럽게 변화한다.
+
+
+AI 활용 복습 문제
+
+문제 1. 요소를 회전시키는 Transform 함수는 무엇인가?
+
+정답: rotate()
+
+문제 2. 요소를 확대하거나 축소하는 Transform 함수는 무엇인가?
+
+정답: scale()
+
+문제 3. 요소를 이동시키는 Transform 함수는 무엇인가?
+
+정답: translate()
+
+문제 4. CSS 변화가 진행되는 시간을 설정하는 속성은 무엇인가?
+
+정답: transition-duration
+
+문제 5. 마우스를 올렸을 때 요소가 1.2배 커지도록 하려면 어떻게 작성해야 하는가?
+
+정답:
+.box:hover {
+    transform: scale(1.2);
+}
+*/
